@@ -1,0 +1,15 @@
+# Node (Frontend)
+node_modules/
+dist/
+.vscode/
+.idea/
+
+# Java / Maven (Backend)
+target/
+*.class
+*.jar
+*.log
+
+# Environment / Secrets
+.env
+application.properties
